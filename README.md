@@ -42,3 +42,4 @@ Login: Admin `admin@zorcaa.neo` / `admin123` · User `user` / `12345678`.
 - Bucket `link-icons` bersifat publik-baca: URL ikon resource private dapat diakses siapa pun yang mengetahui URL-nya.
 - Batas percobaan login mengandalkan rate limit bawaan Supabase Auth.
 # LV-Linkvault
+# LV-Linkvault
