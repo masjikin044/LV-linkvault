@@ -1,4 +1,4 @@
-import { createServerClient } from "@supabase/ssr";
+import { createServerClient, type SetAllCookies } from "@supabase/ssr";
 import { cookies } from "next/headers";
 
 /** Client server-side yang memakai sesi user (tunduk pada RLS). */
@@ -10,7 +10,7 @@ export async function createClient() {
     {
       cookies: {
         getAll: () => cookieStore.getAll(),
-        setAll: (list) => {
+        setAll: (list: Parameters<SetAllCookies>[0]) => {
           try {
             list.forEach(({ name, value, options }) => cookieStore.set(name, value, options));
           } catch {
